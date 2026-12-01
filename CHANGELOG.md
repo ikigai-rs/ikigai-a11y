@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.8.0
+
+### Changed
+
+- Moved to ikigai-core 0.5.7 (core 0.5 cascade, ledger #4602); clean reuse is on by default.
+- Updated ikigai-conformance to 0.16.0 for core 0.5.
+
 ## 0.7.0
 
 ### Changed
