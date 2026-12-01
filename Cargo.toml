@@ -1,6 +1,6 @@
 [package]
 name = "ikigai-a11y"
-version = "0.7.1"
+version = "0.8.0"
 edition = "2021"
 license = "MIT OR Apache-2.0"
 description = "Accessibility as a resolvable ikigai resource: the layered a11y config (a11y.toml ⊕ {app}.a11y.toml), WCAG contrast math, and a contrast-floor pass that repairs a syntax theme's own CSS in its own palette."
@@ -17,7 +17,8 @@ categories = ["accessibility", "wasm"]
 # 0.3.0 scopes held content to its deliverer (ledger #2965). The old 0.2
 # pin excludes these scoped content-store types under Cargo's 0.x rules.
 # core 0.4.0 (scope opacity, structured denials; the core 0.4.0 cascade, ledger #3893).
-ikigai-core = "0.4.0"
+# Core 0.5 cascade: 0.5.7 enables clean reuse by default.
+ikigai-core = "0.5.7"
 serde = { version = "1", features = ["derive"] }
 # Pure-Rust, wasm-clean: the config half compiles to wasm32-unknown-unknown.
 toml = "0.8"
@@ -47,8 +48,8 @@ themes = ["dep:two-face", "dep:syntect"]
 futures = "0.3"
 # The module recipe as one test (`tests/conformance.rs`): walks every bound
 # endpoint and reports every violation at once. 0.12 also probes BODIES and
-# BODY-INPUTS by default. 0.15.0 is the release on core 0.4.0.
-ikigai-conformance = "0.15.0"
+# BODY-INPUTS by default. 0.16.0 is the release on core 0.5.
+ikigai-conformance = "0.16.0"
 
 [[example]]
 name = "theme_survey"
